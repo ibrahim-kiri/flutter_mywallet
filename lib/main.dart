@@ -1,11 +1,17 @@
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:mywallet/classes/homecontent.dart';
+import 'package:mywallet/firebase_options.dart';
 import 'package:mywallet/screens/splashscreen.dart';
 
 void main() async {
+  // Initialize Firebase before running the app
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+
   runApp(const MyWallet());
 }
 
+// Root widget for the app
 class MyWallet extends StatelessWidget {
   const MyWallet({super.key});
 

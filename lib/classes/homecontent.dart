@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:mywallet/screens/pages/mobile_recharge.dart';
 import 'package:mywallet/screens/pages/pay_bill.dart';
 import 'package:mywallet/screens/pages/transfer.dart';
+import 'package:mywallet/screens/pages/withdraw.dart';
+import 'package:mywallet/screens/pages/add_acard.dart';
 
 // Homecontent widget represents the main screen of the app
 class Homecontent extends StatelessWidget {
@@ -43,20 +46,38 @@ class Homecontent extends StatelessWidget {
         mainAxisSpacing: 15, // Spacing between rows.
         children: [
           _buildMenuItem(
+            Icons.account_balance_wallet,
+            'Account\nand Card',
+            () => Navigator.push(context,
+                MaterialPageRoute(builder: (context) => const AddAcard())),
+          ),
+          _buildMenuItem(
             Icons.swap_horiz,
             'Transfer',
+            () => Navigator.push(context,
+                MaterialPageRoute(builder: (context) => const TransferPage())),
+          ),
+          _buildMenuItem(
+            Icons.attach_money,
+            'Withdraw',
+            () => Navigator.push(context,
+                MaterialPageRoute(builder: (context) => const WithdrawPage())),
+          ),
+          _buildMenuItem(
+            Icons.phone_android,
+            'Mobile\nrecharge',
             () => Navigator.push(
-              context,
-              MaterialPageRoute(builder: (context) => const TransferPage()),
-            ),
+                context,
+                MaterialPageRoute(
+                    builder: (context) => const MobileRechargePage())),
           ),
           _buildMenuItem(
             Icons.receipt,
             'Pay the bill',
             () => Navigator.push(
-              context,
-              MaterialPageRoute(builder: (context) => const PayTheBillPage()),
-            ),
+                context,
+                MaterialPageRoute(
+                    builder: (context) => const PayTheBillPage())),
           ),
         ],
       ),

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:mywallet/classes/homecontent.dart';
+import 'package:mywallet/screens/pages/register.dart';
 
 // Splashscreen widget represents the splash screen of the app.
 class Splashscreen extends StatefulWidget {
@@ -15,23 +15,24 @@ class _SplashscreenState extends State<Splashscreen> {
   @override
   Widget build(BuildContext context) {
     return SafeArea(
-        child: Scaffold(
-      backgroundColor: Colors.blue.shade900,
-      body: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          _topImageSection(), // Displays the top image section.
+      child: Scaffold(
+        backgroundColor: Colors.blue.shade900,
+        body: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            _topImageSection(), // Displays the top image section.
 
-          const SizedBox(height: 24),
+            const SizedBox(height: 24),
 
-          _middleScreenText(), // Displays the middle text section.
+            _middleScreenText(), // Displays the middle text section.
 
-          const SizedBox(height: 32),
+            const SizedBox(height: 32),
 
-          _splashButton(context), // Displays the "Get started" button.
-        ],
+            _splashButton(context), // Displays the "Get started" button.
+          ],
+        ),
       ),
-    ));
+    );
   }
 }
 
@@ -88,7 +89,7 @@ Widget _splashButton(BuildContext context) {
       // Action to perform when the button is pressed.
       Navigator.push(
         context,
-        MaterialPageRoute(builder: (context) => const Homecontent()),
+        MaterialPageRoute(builder: (context) => const SignUpPage()),
       );
     },
     child: const Text(

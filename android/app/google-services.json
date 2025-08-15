@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "626598918661",
+    "project_id": "flutter-mywallet",
+    "storage_bucket": "flutter-mywallet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626598918661:android:5b8e4bc1d8f0db4b583a6c",
+        "android_client_info": {
+          "package_name": "com.example.mywallet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSMfb1mdpIbDbKsMaC1359XR7nCV_Jdkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
